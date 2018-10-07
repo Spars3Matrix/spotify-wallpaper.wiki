@@ -28,11 +28,11 @@ Specifies whether the centered cover fits or fills the entered dimensions.
 default: ```false```
 
 ### clientId
-Your client id from spotify.
+Your client id from spotify. You can get the it [here](https://developer.spotify.com/dashboard/applications).
 default: ```not set```
 
 ### clientSecret
-Your client secret from spotify.
+Your client secret from spotify. You can get the it [here](https://developer.spotify.com/dashboard/applications).
 default: ```not set```
 
 ### port
