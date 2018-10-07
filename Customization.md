@@ -1,0 +1,1 @@
+This app has a few customization options. You can change them by adjusting values in the 'config.json' file.
