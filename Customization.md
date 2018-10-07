@@ -7,46 +7,46 @@ This are the customizable options.
 The width of the generated wallpaper in pixels.
 default: ```1920```
 
-## wallpaperHeight
+### wallpaperHeight
 The height of the generated wallpaper in pixels.
 default: ```1080```
 
-## coverWidth
+### coverWidth
 The width of the centered cover in pixels.
 default: ```700```
 
-## coverHeight
+### coverHeight
 The height of the centered cover in pixels.
 default: ```700```
 
-## blur
+### blur
 The intensity of the background blur.
 default: ```25```
 
-## coverFit
+### coverFit
 Specifies whether the centered cover fits or fills the entered dimensions.
 default: ```false```
 
-## clientId
+### clientId
 Your client id from spotify.
 default: ```not set```
 
-## clientSecret
+### clientSecret
 Your client secret from spotify.
 default: ```not set```
 
-## port
+### port
 A non-used port on your machine to temporarily spin up the server at.
 default: ```3001```
 
-## interval
+### interval
 The timespan between song checks in seconds.
 default: ```60```
 
-## log
+### log
 The location of logfile (relative to app root).
 default: ```./log.txt```
 
-## output
+### output
 The output location of the generated wallpaper. When this property is not set, will the wallpaper be save in the wallpapers folder in the app root.
 default: ```not set```
